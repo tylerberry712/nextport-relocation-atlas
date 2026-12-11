@@ -1,5 +1,7 @@
 # NEXTPORT
 
+[Open the live NEXTPORT app](https://nextport-tylerberry.streamlit.app)
+
 A relocation observatory for a new finance graduate. A three-question lifestyle quiz creates editable weights for rent, historical employed-resident growth, finance/insurance business locations, preferred weather and arts/recreation locations. Visitors get ranked counties, an interactive map, score explanations, any-two-county comparisons, county detail, a personal rent-budget scenario and downloadable data. A Decision lab tests preference sensitivity without changing the underlying data or eligible population, and a pinned route preserves a session shortlist.
 
 Built by Tyler Berry for Financial Data Analytics I. Public repository: https://github.com/tylerberry712/nextport-relocation-atlas. The app helps visitors inspect relocation trade-offs; it does not guarantee employment or predict a best place for everyone.
