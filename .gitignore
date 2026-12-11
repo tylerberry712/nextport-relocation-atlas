@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+data_raw/
+notes/
+.env
+.streamlit/secrets.toml
+
+# Local review and launch artifacts
+REVIEW.md
+RUBRIC_AUDIT.md
+TEST_RESULTS.txt
+Preview_Nextport.command
+scripts/design_preview.py

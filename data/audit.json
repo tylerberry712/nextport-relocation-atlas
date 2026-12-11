@@ -1,0 +1,19 @@
+{
+  "rows": 3222,
+  "unique_keys": 3222,
+  "population_total": 340110988,
+  "coverage": {
+    "rent": 1358,
+    "employment_growth": 3210,
+    "finance_density": 3022,
+    "recreation_density": 2496,
+    "temp_01": 3096
+  },
+  "temperature_complete_count": 3096,
+  "all_five_available": 1338,
+  "notes": [
+    "No absent CBP sector row is imputed as zero.",
+    "NOAA historical county geography is not reallocated to new Connecticut planning regions.",
+    "Raw files are read only."
+  ]
+}

@@ -1,0 +1,6 @@
+join,spine_rows,source_rows,matched_keys,unmatched_spine_keys,unmatched_source_keys
+Gazetteer coordinates,3222,3222,3222,0,0
+Zillow rent,3222,1366,1358,1864,8
+USDA employed residents,3222,3233,3221,1,12
+Census CBP sector establishments,3222,3048,3048,174,0
+NOAA 10-year monthly temperature means,3222,3104,3096,126,8
